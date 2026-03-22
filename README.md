@@ -24,7 +24,7 @@ Rot — are mechanistically distinct and require different mitigations.
 |------|------|
 | 📝 Substack Chapter | https://junyizhang2.substack.com/p/five-ways-context-kills-agents |
 | 💻 Demo Notebook | Chapter24_Context_Failures_Demo.ipynb |
-| 🎬 Video | [To be added] |
+| 🎬 Video | https://youtu.be/21207VdA08Q |
 
 ---
 
